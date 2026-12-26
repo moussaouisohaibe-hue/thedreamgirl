@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Dream Girl | Sacs & Accessoires</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+
+</head>
+<body>
+    <header>
+        <a class="brand" href="#home">The Dream Girl</a>
+        <nav>
+            <a href="#home">Accueil</a>
+            <a href="#products">Collection</a>
+            <button type="button" id="cart-btn">
+                Panier (<span id="cart-count">0</span>)
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <p>SACS & ACCESSOIRES</p>
+            <h1>La collection The Dream Girl</h1>
+            <a class="btn" href="#products">Découvrir la collection</a>
+        </section>
+
+        <section class="products" id="products">
+            <h2>Notre collection</h2>
+            <div id="product-grid"></div>
+        </section>
+    </main>
+
+    <dialog id="cart-dialog">
+        <h2>Mon panier</h2>
+        <div id="cart-items"></div>
+
+        <label for="customer-name">Nom complet</label>
+        <input id="customer-name" type="text"
+               placeholder="Votre nom">
+
+        <label for="customer-phone">Téléphone</label>
+        <input id="customer-phone" type="tel"
+               placeholder="05 XX XX XX XX">
+
+        <label for="customer-wilaya">Wilaya</label>
+        <input id="customer-wilaya" type="text"
+               placeholder="Votre wilaya">
+
+        <label for="customer-city">Commune</label>
+        <input id="customer-city" type="text"
+               placeholder="Votre commune">
+
+        <p>Total : <strong id="cart-total">0 DA</strong></p>
+        <button type="button" id="checkout-btn" class="btn">
+            Commander sur WhatsApp
+        </button>
+        <button type="button" id="close-cart">Fermer</button>
+    </dialog>
+</body>
+</html>
